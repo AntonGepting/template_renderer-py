@@ -1,2 +1,8 @@
-{{ title }}
+# {{ title }}
+
 {{ text }}
+
+
+{% for item in items %}
+* [{{ item.name }}]({{ item.link }})
+{% endfor %}
