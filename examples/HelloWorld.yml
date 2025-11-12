@@ -1,2 +1,13 @@
-title: "Jinja2 Render"
+title: "Jinja2 Template Render"
 text: "Hello World!"
+
+items:
+  - name: A
+    link: localhost:80
+
+  - name: B
+    link: localhost:8080
+
+  - name: C
+    link: localhost:9000
+
